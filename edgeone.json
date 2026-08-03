@@ -1,3 +1,6 @@
 {
-  "outputDirectory": "./"
+  "outputDirectory": "./",
+  "cloudFunctions": {
+    "overseasRegions": ["ap-singapore"]
+  }
 }
